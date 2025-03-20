@@ -1,0 +1,6 @@
+.psa-stash
+.psci_modules
+.spago/
+node_modules
+dist
+output

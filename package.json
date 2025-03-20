@@ -1,0 +1,16 @@
+{
+  "name": "opentelemetry-batch-flush-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/joe-op/opentelemetry-batch-flush-test.git"
+  },
+  "author": "Joe Opseth",
+  "homepage": "https://github.com/joe-op/opentelemetry-batch-flush-test#readme",
+  "description": "",
+  "dependencies": {
+    "@opentelemetry/sdk-trace-web": "^1.30.1"
+  }
+}
