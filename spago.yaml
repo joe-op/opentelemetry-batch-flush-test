@@ -1,0 +1,13 @@
+package:
+  name: opentelemetry-batch-flush-test
+  dependencies:
+    - console
+    - effect
+    - prelude
+  test:
+    main: Test.Main
+    dependencies: []
+workspace:
+  packageSet:
+    registry: 63.5.0
+  extraPackages: {}

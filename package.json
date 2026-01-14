@@ -2,7 +2,12 @@
   "name": "opentelemetry-batch-flush-test",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "build": "node_modules/.bin/spago build",
+    "build:dev": "watchexec -w src -e purs,html node_modules/.bin/spago build",
+    "serve": "node_modules/.bin/esbuild index.js --bundle --servedir=dist --outdir=dist/js",
+    "test": "node_modules/.bin/spago test"
+  },
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/joe-op/opentelemetry-batch-flush-test.git"
@@ -11,6 +16,19 @@
   "homepage": "https://github.com/joe-op/opentelemetry-batch-flush-test#readme",
   "description": "",
   "dependencies": {
+    "@opentelemetry/exporter-trace-otlp-http": "^0.200.0",
+    "@opentelemetry/instrumentation": "^0.200.0",
+    "@opentelemetry/plugin-document-load": "^0.13.1",
     "@opentelemetry/sdk-trace-web": "^1.30.1"
+  },
+  "devDependencies": {
+    "delete": "^1.1.0",
+    "esbuild": "^0.25.1",
+    "eslint": "^9.22.0",
+    "gulp": "^5.0.0",
+    "purescript": "^0.15.15",
+    "purescript-psa": "^0.9.0",
+    "purs-tidy": "^0.11.0",
+    "spago": "^0.93.43"
   }
 }
