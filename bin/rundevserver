@@ -1,0 +1,12 @@
+#!/bin/bash
+
+set -euo pipefail
+
+host="${OTEL_BATCH_LOG_RECORD_PROCESSOR_TEST_HOST:-0.0.0.0}"
+port="${OTEL_BATCH_LOG_RECORD_PROCESSOR_TEST_PORT:-8000}"
+
+if [ -d "node_modules/.bin" ]; then
+  PATH="$PATH:$(realpath node_modules/.bin)"
+fi
+
+esbuild --serve=$host:$port --servedir=dist --outdir=dist/js
